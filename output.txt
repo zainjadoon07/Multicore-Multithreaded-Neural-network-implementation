@@ -1,0 +1,97 @@
+=== Multi-Core Neural Network Simulation ===
+
+Configuration:
+Hidden Layers: 2
+Neurons per Layer: 8
+
+[INPUT LAYER] Outputs: 0.5700 0.2900 0.4600 0.6300 0.8000 0.9700 1.1400 1.3100 
+=== Multi-Core Neural Network Simulation ===
+
+Configuration:
+Hidden Layers: 2
+Neurons per Layer: 8
+
+[HIDDEN LAYER 1] Outputs: 3.3330 3.2290 2.2200 3.3060 2.9980 3.5280 2.8240 2.5560 
+=== Multi-Core Neural Network Simulation ===
+
+Configuration:
+Hidden Layers: 2
+Neurons per Layer: 8
+
+[HIDDEN LAYER 2] Outputs: 10.6049 11.2052 10.9897 10.9634 10.9983 12.3855 11.2117 10.8591 
+=== Multi-Core Neural Network Simulation ===
+
+Configuration:
+Hidden Layers: 2
+Neurons per Layer: 8
+
+[OUTPUT LAYER] Outputs: 40.7889 42.8339 46.2878 44.4967 48.8275 41.3631 47.7805 47.5765 
+[OUTPUT LAYER] Total output: 359.9548
+[OUTPUT LAYER] f(x1) = 64964.2136
+[OUTPUT LAYER] f(x2) = 64603.7588
+
+=== Multi-Core Neural Network Simulation ===
+
+Configuration:
+Hidden Layers: 2
+Neurons per Layer: 8
+
+Forward Pass 1 completed.
+
+Backward values used for Forward Pass 2:
+f(x1) = 1.98989e-314, f(x2) = 0
+
+[INPUT LAYER] Outputs: 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 
+=== Multi-Core Neural Network Simulation ===
+
+Configuration:
+Hidden Layers: 2
+Neurons per Layer: 8
+
+Forward Pass 1 completed.
+
+Backward values used for Forward Pass 2:
+f(x1) = 1.98989e-314, f(x2) = 0
+
+[HIDDEN LAYER 1] Outputs: 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 
+=== Multi-Core Neural Network Simulation ===
+
+Configuration:
+Hidden Layers: 2
+Neurons per Layer: 8
+
+Forward Pass 1 completed.
+
+Backward values used for Forward Pass 2:
+f(x1) = 1.98989e-314, f(x2) = 0
+
+[HIDDEN LAYER 2] Outputs: 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 
+=== Multi-Core Neural Network Simulation ===
+
+Configuration:
+Hidden Layers: 2
+Neurons per Layer: 8
+
+Forward Pass 1 completed.
+
+Backward values used for Forward Pass 2:
+f(x1) = 1.98989e-314, f(x2) = 0
+
+[OUTPUT LAYER] Outputs: 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 0.0000 
+[OUTPUT LAYER] Total output: 0.0000
+[OUTPUT LAYER] f(x1) = 0.5000
+[OUTPUT LAYER] f(x2) = -0.0000
+
+=== Multi-Core Neural Network Simulation ===
+
+Configuration:
+Hidden Layers: 2
+Neurons per Layer: 8
+
+Forward Pass 1 completed.
+
+Backward values used for Forward Pass 2:
+f(x1) = 1.98989e-314, f(x2) = 0
+
+Forward Pass 2 completed.
+
